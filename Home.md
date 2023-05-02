@@ -52,4 +52,7 @@ Also, if there are no changes, it will show the message no changes to commit, wo
 
 ![image](https://user-images.githubusercontent.com/128334064/235586022-68bd523f-ca07-4d8e-8112-29744777057a.png)
 
+### git push
+The command  is used to transfer the commits or pushing the content from the local repository to the remote repository.
 
+The command is used after a local repository has been modified, and the modifications are to be shared with the remote teammates.
