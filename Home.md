@@ -42,3 +42,14 @@ The git checkout command is used to switch between branches, whenever the work i
 * create a new branch with checkout both can be done in one go : git checkout -b <new_branch>
 ![image](https://user-images.githubusercontent.com/128334064/235579555-680c2942-ee01-4a14-b0a0-7c4bb70e37c7.png)
 
+git status
+
+The git status command tells the current state of the repository.
+
+The command gives the current working branch. If the files are in the staging area, but not committed, it will be shown by the git status. 
+
+Also, if there are no changes, it will show the message no changes to commit, working directory clean.
+
+![image](https://user-images.githubusercontent.com/128334064/235586022-68bd523f-ca07-4d8e-8112-29744777057a.png)
+
+
