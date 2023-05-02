@@ -20,3 +20,14 @@ The command downloads the remote repository to the computer.
 git clone <url>
  
 ![image](https://user-images.githubusercontent.com/128334064/235577469-8da26a57-3011-4079-adb7-597b4878859b.png)
+
+The git branch command is used to determine what branch the local repository is on.
+
+The command is used for adding and deleting a branch.
+
+Create a new branch : git branch <branch_name>
+
+List all remote or local branches  :  git branch -a
+
+ Delete a branch : git branch -d <branch_name>
+
