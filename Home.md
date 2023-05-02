@@ -33,3 +33,11 @@ The command is used for adding and deleting a branch.
 
 *  Delete a branch : git branch -d <branch_name>
 
+### git checkout
+
+The git checkout command is used to switch between branches, whenever the work is to be started on a different branch.
+
+* Checkout an existing branch : git checkout <branch_name>
+
+* Checkout and create a new branch with that name : git checkout -b <new_branch>
+
