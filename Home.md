@@ -17,4 +17,6 @@ The git clone command is used to create a local working copy of an existing remo
 
 The command downloads the remote repository to the computer.
 
-git clone "url"
+git clone <url>
+ 
+![image](https://user-images.githubusercontent.com/128334064/235577469-8da26a57-3011-4079-adb7-597b4878859b.png)
