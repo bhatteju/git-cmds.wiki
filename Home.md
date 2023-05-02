@@ -40,4 +40,5 @@ The git checkout command is used to switch between branches, whenever the work i
 * Checkout an existing branch : git checkout <branch_name>
 
 * Checkout and create a new branch with that name : git checkout -b <new_branch>
+![image](https://user-images.githubusercontent.com/128334064/235579555-680c2942-ee01-4a14-b0a0-7c4bb70e37c7.png)
 
