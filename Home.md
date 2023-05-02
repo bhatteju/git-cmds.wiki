@@ -3,6 +3,8 @@
 Git is the most commonly used version control system. Git tracks the changes you make to files, so you have a record of what has been done, and you can revert to specific versions should you ever need to.
 
  Git also makes collaboration easier, allowing changes by multiple people to all be merged into one source. 
+![image](https://user-images.githubusercontent.com/128334064/235577383-bebfdf7d-a3d1-4926-9a77-c2b1a1cded26.png)
+
 
 While we actively use two repositories. 
 
