@@ -56,3 +56,14 @@ Also, if there are no changes, it will show the message no changes to commit, wo
 The command  is used to transfer the commits or pushing the content from the local repository to the remote repository.
 
 The command is used after a local repository has been modified, and the modifications are to be shared with the remote teammates.
+
+### git pull
+The cmd is used to fetch and merge changes from the remote repository to the local repository.
+
+The command "git pull origin master" copies all the files from the master branch of the remote repository to the local repository.
+
+![image](https://user-images.githubusercontent.com/128334064/235590017-5e3bbd2e-8950-43eb-bd54-882cdc38fcbc.png)
+
+### git add
+Add command is used after checking the status of the files, to add those files to the staging area.
+Before running the commit command, "git add" is used to add any new or modified files.
